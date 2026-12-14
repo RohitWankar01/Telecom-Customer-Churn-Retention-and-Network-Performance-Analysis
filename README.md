@@ -5,7 +5,6 @@
 ![SQL](https://img.shields.io/badge/SQL-Database%20Analysis-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![Domain](https://img.shields.io/badge/Domain-Telecommunication-green)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
 ## 1. Project Overview
 
