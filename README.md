@@ -85,7 +85,9 @@ The relational database consists of three tables:
 - The `customerID` column acts as the primary key in the `customers_cleaned` table.
 - The `customerID` column in `network_performance` acts as a foreign key referencing `customers_cleaned`.
 - A one-to-many relationship enables combined customer and network performance analysis.
-  ![Database_Schema](./Screenshots/database_schema.png)
+### Database Schema Diagram
+
+![Database Schema](./Screenshots/database_schema.png)
 
 ## 6. Data Cleaning and Validation
 
