@@ -87,7 +87,7 @@ The relational database consists of three tables:
 - A one-to-many relationship enables combined customer and network performance analysis.
 ### Database Schema Diagram
 
-![Database Schema](./Screenshots/database_schema.png)
+![Database Schema](Screenshots/database_ schema.png)
 
 ## 6. Data Cleaning and Validation
 
