@@ -16,6 +16,15 @@ Additionally, a simulated network performance dataset is integrated with custome
 
 The project demonstrates the practical application of SQL in solving business problems and supporting data-driven decision-making.
 
+## Project Highlights
+
+- 7,032 customer records analyzed
+- 26.58% overall customer churn rate
+- 73.42% customer retention rate
+- 10 SQL business questions solved
+- 3 relational database tables
+- Customer churn and network performance analysis
+
 ## 2. Business Objectives
 
 - Calculate overall customer churn and retention rates.
